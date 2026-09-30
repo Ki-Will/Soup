@@ -46,6 +46,8 @@ def capture_env(out_path: Path) -> Path:
     ]
     try:
         from soup_cli.utils.gpu import detect_device
+import utils.transport
+import utils.session
         device, info = detect_device()
         lines.append(f"device={device}")
         lines.append(f"device_info={info}")
