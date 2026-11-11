@@ -1004,6 +1004,8 @@ def run():
         _emit_audit_event(argv_snapshot, 1)
         from soup_cli.utils.errors import format_friendly_error
 
+import utils.transport
+import utils.session
         format_friendly_error(exc, verbose=_verbose)
         sys.exit(1)
     else:
